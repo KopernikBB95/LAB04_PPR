@@ -27,7 +27,7 @@ while (true)
     }
     if (artifactId < 1)
     {
-        Console.WriteLine("Identyfikator nie może być liczbą ujemną lub mniejszą niż 0");
+        Console.WriteLine("Identyfikator nie może być mniejszy niż 1.");
         continue;
     }
     break;
@@ -35,13 +35,13 @@ while (true)
 
 int left = 0;
 int right = artefakty.Length - 1;
-int foundId = -1;
+int foundIndex = -1;
 while (left <= right)
 {
     int middle = (left + right) / 2;
     if (artefakty[middle] == artifactId)
     {
-        foundId = middle;
+        foundIndex = middle;
         break;
     }
     if (artefakty[middle] < artifactId)
@@ -54,9 +54,9 @@ while (left <= right)
     }
 }
 
-if (foundId != -1)
+if (foundIndex != -1)
 {
-    Console.WriteLine($"Znaleziono artefakt {artifactId} na indeksie {foundId}");
+    Console.WriteLine($"Znaleziono artefakt {artifactId} na indeksie {foundIndex}");
 }
 else
 {
