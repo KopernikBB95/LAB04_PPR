@@ -30,7 +30,7 @@ while (true)
     bool correctId = int.TryParse(Console.ReadLine(), out artifactId);
     if (!correctId)
     {
-        Console.WriteLine("Identyfikator musi być cyfrą");
+        Console.WriteLine("Identyfikator musi być liczbą");
         continue;
     }
         if (artifactId < 1)
